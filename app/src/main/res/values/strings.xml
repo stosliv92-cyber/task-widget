@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Завдання</string>
+    <string name="widget_name">Мої завдання</string>
+    <string name="hint">Нове завдання…</string>
+    <string name="empty">Поки порожньо.\nДодай перше завдання ✍️</string>
+    <string name="counter">Залишилось: %1$d з %2$d</string>
+    <string name="clear_done">Прибрати виконані</string>
+    <string name="delete">Видалити</string>
+    <string name="widget_title">📝 Завдання · %1$d</string>
+    <string name="widget_empty">Немає завдань. Натисни +</string>
+    <string name="widget_tip">Тримай палець на робочому столі → Віджети → «Мої завдання»</string>
+</resources>
